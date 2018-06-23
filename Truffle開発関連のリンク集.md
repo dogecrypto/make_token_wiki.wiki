@@ -1,7 +1,5 @@
-
-### 記事
-
 * https://openzeppelin.org/
+* https://openzeppelin.org/api/docs/crowdsale_Crowdsale.html
 
 * https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
 
