@@ -2,6 +2,7 @@
 
 * Aragon
 * Storj
+  * https://github.com/storj/storj-contracts
 * Augur
 * Omisego
 * TIERION
