@@ -3,3 +3,5 @@
 
 * https://blog.zeppelin.solutions/the-hitchhikers-guide-to-smart-contracts-in-ethereum-848f08001f05
 
+
+* https://github.com/ethereum/wiki/wiki/Safety#favor-pull-over-push-for-external-calls
