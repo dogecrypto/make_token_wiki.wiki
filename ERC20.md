@@ -43,7 +43,7 @@ contract BurnableToken is BasicToken {
 
 * https://github.com/OpenZeppelin/openzeppelin-solidity/blob/master/contracts/token/ERC20/MintableToken.sol
 
-```
+```solidity
 pragma solidity ^0.4.24;
 
 import "./StandardToken.sol";
