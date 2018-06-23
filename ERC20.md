@@ -7,6 +7,8 @@
 
 * https://github.com/OpenZeppelin/openzeppelin-solidity/blob/master/contracts/token/ERC20/StandardToken.sol
 * https://github.com/ConsenSys/Tokens/blob/master/contracts/eip20/EIP20.sol
+* https://github.com/Firstbloodio/token/blob/master/smart_contract/FirstBloodToken.sol
+* https://github.com/OpenZeppelin/openzeppelin-solidity/blob/master/contracts/token/ERC20/StandardToken.sol
 
 #### Burn 
 
