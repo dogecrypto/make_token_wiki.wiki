@@ -3,6 +3,7 @@
 * Aragon
 * Storj
   * https://github.com/storj/storj-contracts
+  * StandardToken利用
 * Augur
 * Omisego
 * TIERION
