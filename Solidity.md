@@ -1,3 +1,10 @@
+### install
+
+```js
+ npm install -g solc
+```
+
+### basic usage
 
 ### link 
 
