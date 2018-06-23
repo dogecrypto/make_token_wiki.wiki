@@ -14,6 +14,8 @@
 
 ### Security
 
+* https://github.com/ConsenSys/smart-contract-best-practices
+
 ### link 
 
 * https://eips.ethereum.org/EIPS/eip-20
