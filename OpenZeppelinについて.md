@@ -1,3 +1,10 @@
-OpenZeppelinについて
+### OpenZeppelinを利用しているプロジェクト
 
-よく使うやつとかの処理などまとめとく。
+* Aragon
+* Storj
+* Augur
+* Omisego
+* TIERION
+* CIVIC
+
+### ライブラリの機能について
