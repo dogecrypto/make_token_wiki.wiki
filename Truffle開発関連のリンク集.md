@@ -5,3 +5,5 @@
 
 
 * https://github.com/ethereum/wiki/wiki/Safety#favor-pull-over-push-for-external-calls
+
+* https://github.com/ConsenSys/Ethereum-Development-Best-Practices/wiki/Fallback-functions-and-the-fundamental-limitations-of-using-send()-in-Ethereum-&-Solidity
