@@ -3,7 +3,7 @@
 * https://eips.ethereum.org/EIPS/eip-20
 * https://github.com/ethereum/EIPs/blob/master/EIPS/eip-20.md
 
-#### 標準実装
+### 標準実装
 
 * https://github.com/OpenZeppelin/openzeppelin-solidity/blob/master/contracts/token/ERC20/StandardToken.sol
 * https://github.com/ConsenSys/Tokens/blob/master/contracts/eip20/EIP20.sol
@@ -11,6 +11,8 @@
 #### Burn 
 
 #### Mint
+
+### Security
 
 #### link 
 
@@ -20,3 +22,4 @@
 
 * https://github.com/ConsenSys/Tokens
 * https://github.com/OpenZeppelin/openzeppelin-solidity
+* https://openzeppelin.org/api/docs/crowdsale_Crowdsale.html
