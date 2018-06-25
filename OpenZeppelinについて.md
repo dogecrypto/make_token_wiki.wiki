@@ -11,8 +11,6 @@
 
 などなど
 
-* https://openzeppelin.org/
-* https://openzeppelin.org/api/docs/token_ERC20_CappedToken.html
 
 ## ライブラリの機能について
 
@@ -28,3 +26,9 @@
 * Burnable
 
 ### その他
+
+### link 
+
+* https://openzeppelin.org/
+* https://openzeppelin.org/api/docs/token_ERC20_CappedToken.html
+* https://github.com/OpenZeppelin/openzeppelin-solidity/tree/v1.8.0/contracts/token/ERC20
