@@ -19,13 +19,39 @@
 ### よく使われるライブラリ
 
 * SafeMath
+  * https://openzeppelin.org/api/docs/math_SafeMath.html
+  * 四則演算
+  * uint256利用
 * Ownable
-* StandardToken
+  * https://openzeppelin.org/api/docs/ownership_Ownable.html
+  * Owner権限の変更
 * Pausable
-* Mintable
-* Burnable
+  * https://openzeppelin.org/api/docs/lifecycle_Pausable.html
+  * トークンの送信処理制御
+* StandardToken
+  * https://openzeppelin.org/api/docs/token_ERC20_StandardToken.html
+  * ERC20標準トークン
+  * allowance, approve, decreaseApproval, increaseApproval、transferFromといったERC20の標準インターフェース実装
+  * ERC20, BasicToken継承
+* PausableToken
+  * https://openzeppelin.org/api/docs/token_ERC20_PausableToken.html
+  * StandardTokenの関数に対してwhenNotPaused modifierを追加、オーバーライドしてる
+  * StandardToken, Pausable継承
+* MintableToken
+  * https://openzeppelin.org/api/docs/token_ERC20_MintableToken.html
+  * StandardToken, Ownable継承
+  * Mint(トークンの枚数追加)可能なToken
+  * コインオーナーのみ利用可能
+  * StandardToken, Ownable継承
+* BurnableToken
+  * https://openzeppelin.org/api/docs/token_ERC20_BurnableToken.html
+  * Burn(トークンの枚数削除)可能なToken
+  * BasicToken継承
 
 ### その他
+
+* TokenVesting
+  * https://openzeppelin.org/api/docs/token_ERC20_TokenVesting.html
 
 ### link 
 
