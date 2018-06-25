@@ -16,3 +16,5 @@
 
 * https://dappsforbeginners.wordpress.com
   * コインの作り方、コントラクト同士の連携とかオークション実装とか説明している
+
+* https://blog.zeppelin.solutions/designing-the-architecture-for-your-ethereum-application-9cec086f8317
