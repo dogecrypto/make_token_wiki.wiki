@@ -1,22 +1,9 @@
-## OpenZeppelinを利用しているプロジェクト
 
-* Aragon
-* Storj
-  * https://github.com/storj/storj-contracts
-  * StandardToken利用
-* Augur
-* Omisego
-* TIERION
-* CIVIC
-
-などなど
-
-
-## ライブラリの機能について
+### ライブラリの機能について
 
 * ERC20の基本的な通貨作成(StandardToken)、+αでOwnable、Pausable、Mintable、Burnableなどの機能が追加できる
 
-### よく使われるライブラリ
+#### よく使われるライブラリ
 
 * SafeMath
   * https://openzeppelin.org/api/docs/math_SafeMath.html
@@ -48,10 +35,32 @@
   * Burn(トークンの枚数削除)可能なToken
   * BasicToken継承
 
-### その他
+#### その他
 
 * TokenVesting
   * https://openzeppelin.org/api/docs/token_ERC20_TokenVesting.html
+
+### 基本的な利用方法
+
+ERC20の標準的なトークンを作るには
+
+```solidity
+
+```
+
+### OpenZeppelinを利用しているプロジェクト
+
+* Aragon
+* Storj
+  * https://github.com/storj/storj-contracts
+  * StandardToken利用
+* Augur
+* Omisego
+* TIERION
+* CIVIC
+
+などなど
+
 
 ### link 
 
