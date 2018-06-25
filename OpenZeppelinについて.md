@@ -40,6 +40,14 @@
 * TokenVesting
   * https://openzeppelin.org/api/docs/token_ERC20_TokenVesting.html
 
+* CappedToken
+  * Mintable token with a token cap.
+  * https://openzeppelin.org/api/docs/token_ERC20_CappedToken.html
+
+* TokenTimelock
+  * TokenTimelock is a token holder contract that will allow a beneficiary to extract the tokens after a given release time.
+  * https://openzeppelin.org/api/docs/token_ERC20_TokenTimelock.html
+
 ### 基本的な利用方法
 
 ERC20の標準的なトークンを作るには
