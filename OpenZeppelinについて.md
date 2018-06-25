@@ -11,11 +11,11 @@
 
 などなど
 
-思っていたより結構凝ったことしてるプロジェクトが多かった。。。 
-
 * https://openzeppelin.org/
 
 ## ライブラリの機能について
+
+* ERC20の基本的な通貨作成(StandardToken)、+αでOwnable、Pausable、Mintable、Burnableなどの機能が追加できる
 
 ### よく使うライブラリ
 
