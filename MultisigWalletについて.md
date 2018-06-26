@@ -37,3 +37,5 @@
 
 * https://medium.com/hellogold/ethereum-multi-signature-wallets-77ab926ab63b
   * 詳細説明、gnosis wallet
+
+* https://medium.com/talo-protocol/list-of-multisig-wallet-smart-contracts-on-ethereum-3824d528b95e
