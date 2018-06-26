@@ -5,7 +5,7 @@
   * 妙な実装すると後々セキュリティホールがみつかったりしたら大変なことになるので変な機能は入れないほうが良い
 
 * 追加オプション機能について
-  * Burn, Mint, Ownable, Pausableはプロジェクトごとにまちまち
+  * Burnable, Mintable, Ownable, Pausableはプロジェクトごとにまちまち
   * OpenZeppelinのライブラリ利用
 
 * ロックアップ
