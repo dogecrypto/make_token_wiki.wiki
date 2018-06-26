@@ -1,5 +1,7 @@
 ちょいといろいろと調査する
 
+全然使われてないっぽいね
+
 ### link
 
 * https://github.com/ConsenSys/MultiSigWallet
