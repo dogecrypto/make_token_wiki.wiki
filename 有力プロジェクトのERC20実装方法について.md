@@ -24,3 +24,4 @@
 
 * 10億枚、18 decimalsが鉄板
   * Ethereumと同じ？
+  * decimalsに関しては同じ
