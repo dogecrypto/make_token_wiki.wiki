@@ -36,3 +36,4 @@
 * https://blog.chronologic.network/how-to-use-consensys-multisigwallet-with-myetherwallet-e1925686fa3e
 
 * https://medium.com/hellogold/ethereum-multi-signature-wallets-77ab926ab63b
+  * 詳細説明、gnosis wallet
