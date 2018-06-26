@@ -19,3 +19,8 @@
   * Medical Token Currency (MTC)、Aragonあたり
   * 少し前に流行ったっぽいが最近だと逆にあまりない？
   * https://etherscan.io/address/0x905e337c6c8645263d3521205aa37bf4d034e745
+
+### コインの仕様
+
+* 10億枚、18 decimalsが鉄板
+  * Ethereumと同じ？
